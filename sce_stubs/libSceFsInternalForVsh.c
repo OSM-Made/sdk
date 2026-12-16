@@ -978,3 +978,11 @@ asm(".global sceFsWsWriteFile\n"
 asm(".global sceFsWsWriteFileExtdata\n"
     ".type sceFsWsWriteFileExtdata @function\n"
     "sceFsWsWriteFileExtdata:\n");
+
+asm(".global sceFsBfsGetRwDeactivateStatus\n"
+    ".type sceFsBfsGetRwDeactivateStatus @function\n"
+    "sceFsBfsGetRwDeactivateStatus:\n");
+
+asm(".global sceFsBfsWaitRwDeactivateForShutdown\n"
+    ".type sceFsBfsWaitRwDeactivateForShutdown @function\n"
+    "sceFsBfsWaitRwDeactivateForShutdown:\n");

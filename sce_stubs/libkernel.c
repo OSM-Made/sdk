@@ -4546,3 +4546,11 @@ asm(".global environ\n"
 asm(".global errno\n"
     ".type   errno, @object\n"
     "errno:\n");
+
+asm(".global sceKernelSpawn\n"
+    ".type sceKernelSpawn @function\n"
+    "sceKernelSpawn:\n");
+
+asm(".global sceKernelGetUpdatemode\n"
+    ".type sceKernelGetUpdatemode @function\n"
+    "sceKernelGetUpdatemode:\n");
