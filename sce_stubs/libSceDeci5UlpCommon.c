@@ -1,5 +1,5 @@
 /* libSceDeci5UlpCommon -- firmware import stub for the DECI libraries the PS5 SDK omits.
- * 62 exports that decid (open-deci-reborn) references. Hand-listed from
+ * 67 exports that decid (open-deci-reborn) references. Hand-listed from
  * the reconstruction's import set; regenerate from the real firmware .sprx with
  * genstub.py for the library's full export list. Empty bodies: the real code is in
  * firmware; this stub only records the NID imports and the DT_NEEDED entry. */
@@ -251,3 +251,23 @@ asm(".global sendData\n"
 asm(".global verifyDeciHeader\n"
     ".type verifyDeciHeader @function\n"
     "verifyDeciHeader:\n");
+
+asm(".global joinHandlerThreadProtocolInfoList\n"
+    ".type joinHandlerThreadProtocolInfoList @function\n"
+    "joinHandlerThreadProtocolInfoList:\n");
+
+asm(".global setHandlerThreadProtocolInfoList\n"
+    ".type setHandlerThreadProtocolInfoList @function\n"
+    "setHandlerThreadProtocolInfoList:\n");
+
+asm(".global scePktMgrPrepareUlpFragmentPacket\n"
+    ".type scePktMgrPrepareUlpFragmentPacket @function\n"
+    "scePktMgrPrepareUlpFragmentPacket:\n");
+
+asm(".global scePktMgrPutUlpFragmentPacket\n"
+    ".type scePktMgrPutUlpFragmentPacket @function\n"
+    "scePktMgrPutUlpFragmentPacket:\n");
+
+asm(".global scePktMgrFinishUlpFragmentPacket\n"
+    ".type scePktMgrFinishUlpFragmentPacket @function\n"
+    "scePktMgrFinishUlpFragmentPacket:\n");
