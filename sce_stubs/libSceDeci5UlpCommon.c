@@ -1,5 +1,5 @@
 /* libSceDeci5UlpCommon -- firmware import stub for the DECI libraries the PS5 SDK omits.
- * 67 exports that decid (open-decid) references. Hand-listed from
+ * 69 exports that decid (open-decid) references. Hand-listed from
  * the reconstruction's import set; regenerate from the real firmware .sprx with
  * genstub.py for the library's full export list. Empty bodies: the real code is in
  * firmware; this stub only records the NID imports and the DT_NEEDED entry. */
@@ -271,3 +271,11 @@ asm(".global scePktMgrPutUlpFragmentPacket\n"
 asm(".global scePktMgrFinishUlpFragmentPacket\n"
     ".type scePktMgrFinishUlpFragmentPacket @function\n"
     "scePktMgrFinishUlpFragmentPacket:\n");
+
+asm(".global sceUlpMgrIsFirstRebootOperation\n"
+    ".type sceUlpMgrIsFirstRebootOperation @function\n"
+    "sceUlpMgrIsFirstRebootOperation:\n");
+
+asm(".global sceUlpMgrSetSystemSoftwareModuleStatus\n"
+    ".type sceUlpMgrSetSystemSoftwareModuleStatus @function\n"
+    "sceUlpMgrSetSystemSoftwareModuleStatus:\n");
